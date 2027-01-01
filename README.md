@@ -35,14 +35,18 @@ At **DA-IICT Gandhinagar** in December 2025, I worked with Dr. Sunitha V on algo
 
 ## Selected projects
 
-| Project | What you can try | Demo |
-| --- | --- | --- |
-| [BayesBench](https://github.com/Dharti-Raval/BayesBench) | Compare variants by expected regret and the value of collecting more data. | [Dashboard](https://bayesbench.onrender.com/) |
-| [ColorSlot](https://github.com/Dharti-Raval/ColorSlot) | Schedule the same exams with three graph coloring algorithms. | [Timetable](https://dharti-raval.github.io/Portfolio/colorslot.html) |
-| [Finite groups](https://github.com/Dharti-Raval/Computational-Exploration-of-Finite-groups-using-Graph-and-Algebraic-Methods) | Explore Cayley graphs, multiplication tables and group classification. | [Guide](https://dharti-raval.github.io/Computational-Exploration-of-Finite-groups-using-Graph-and-Algebraic-Methods/) |
-| [Sliding puzzle solver](https://github.com/Dharti-Raval/Sliding-puzzle-solver-) | Scramble a board and replay a solution found by A\* or IDA\*. | [Puzzle](https://dharti-raval.github.io/Sliding-puzzle-solver-/) |
-| [RepoMind](https://github.com/Dharti-Raval/repomind) | Trace imports and search source files at a specific commit. | [Search](https://repomind-rvok.onrender.com/) |
-| [A11yLens](https://github.com/Dharti-Raval/A11yLens) | Run two axe-core checks on a sample shop and test the fixes. | [Fix Lab](https://dharti-raval.github.io/Portfolio/a11ylens.html) |
+- **[BayesBench](https://github.com/Dharti-Raval/BayesBench)** &middot; [Dashboard](https://bayesbench.onrender.com/)  
+  Compare variants by expected regret and the value of collecting more data.
+- **[ColorSlot](https://github.com/Dharti-Raval/ColorSlot)** &middot; [Timetable](https://dharti-raval.github.io/Portfolio/colorslot.html)  
+  Schedule the same exams with three graph coloring algorithms.
+- **[Finite groups](https://github.com/Dharti-Raval/Computational-Exploration-of-Finite-groups-using-Graph-and-Algebraic-Methods)** &middot; [Guide](https://dharti-raval.github.io/Computational-Exploration-of-Finite-groups-using-Graph-and-Algebraic-Methods/)  
+  Explore Cayley graphs, multiplication tables and group classification.
+- **[Sliding puzzle solver](https://github.com/Dharti-Raval/Sliding-puzzle-solver-)** &middot; [Puzzle](https://dharti-raval.github.io/Sliding-puzzle-solver-/)  
+  Scramble a board and replay a solution found by A\* or IDA\*.
+- **[RepoMind](https://github.com/Dharti-Raval/repomind)** &middot; [Search](https://repomind-rvok.onrender.com/)  
+  Trace imports and search source files at a specific commit.
+- **[A11yLens](https://github.com/Dharti-Raval/A11yLens)** &middot; [Fix Lab](https://dharti-raval.github.io/Portfolio/a11ylens.html)  
+  Run two axe-core checks on a sample shop and test the fixes.
 
 ## Technical skills
 
